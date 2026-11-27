@@ -1,0 +1,97 @@
+Mercury Device Commander: Proprietary Software License Notice
+Лицензионное уведомление о проприетарном программном обеспечении
+
+Copyright (c) 2026 Merlin&Partners LLP (ТОО «Merlin&Partners»), BIN 260940012513, Astana, Kazakhstan.
+All rights reserved. Все права защищены.
+
+----------------------------------------------------------------------
+ENGLISH
+----------------------------------------------------------------------
+
+1. What this repository is.
+   This repository contains installers of Mercury Device Commander and
+   documentation only. The source code of Mercury Device Commander is closed.
+   It is not published, it is not licensed to you under this notice, and it
+   remains the exclusive property of Merlin&Partners LLP.
+
+2. What you may do.
+   You may download the installer from the Releases of this repository or
+   from https://mrcury.app/download, install it, and use the software on
+   your own Mac, under the Terms of Service at https://mrcury.app/terms and
+   the plan you use (https://mrcury.app/pricing).
+
+3. What you may not do without our written permission.
+   - copy, redistribute, rent, sell, sublicense or publish the installer or
+     the software, or offer it for download anywhere else;
+   - modify the software or create derivative works from it;
+   - reverse engineer, decompile or disassemble the software or try to
+     obtain its source code, except where applicable law allows this despite
+     this restriction;
+   - remove or change copyright, license or trademark notices;
+   - use the software or its parts to build a competing product.
+
+4. Trademarks.
+   The names Mercury and Mercury Device Commander, the Mercury wordmark
+   and the Mercury symbol ("M") identify products of Merlin&Partners LLP.
+   This notice grants no right to use them.
+
+5. Third-party components.
+   The application includes open-source components, for example Electron
+   and Chromium. They remain under their own licenses, which are included in
+   the application bundle (LICENSE.electron.txt, LICENSES.chromium.html).
+   This notice does not change those licenses.
+
+6. No warranty beyond the Terms.
+   The software is provided as described in the Terms of Service. Where this
+   notice and the Terms of Service differ, the Terms of Service apply.
+
+7. Contact.
+   office@merlin-partners.com
+
+----------------------------------------------------------------------
+РУССКИЙ
+----------------------------------------------------------------------
+
+1. Что это за репозиторий.
+   В репозитории лежат только установочные файлы Mercury Device Commander и
+   документация. Исходный код Mercury Device Commander закрыт. Он не
+   публикуется, не лицензируется вам этим уведомлением и остаётся
+   исключительной собственностью ТОО «Merlin&Partners».
+
+2. Что вы можете делать.
+   Вы можете скачать установщик из выпусков этого репозитория или со страницы
+   https://mrcury.app/ru/download, установить его и пользоваться программой
+   на своём Mac на условиях https://mrcury.app/ru/terms и выбранного вами
+   тарифа (https://mrcury.app/ru/pricing).
+
+3. Что нельзя без нашего письменного разрешения.
+   - копировать, распространять, сдавать в аренду, продавать,
+     сублицензировать или публиковать установщик и программу, а также
+     предлагать их для скачивания где-либо ещё;
+   - изменять программу и создавать на её основе производные работы;
+   - декомпилировать, дизассемблировать программу или пытаться получить её
+     исходный код, кроме случаев, когда закон разрешает это вопреки данному
+     ограничению;
+   - удалять или менять уведомления об авторских правах, лицензии и
+     товарных знаках;
+   - использовать программу или её части для создания конкурирующего
+     продукта.
+
+4. Товарные знаки.
+   Названия Mercury и Mercury Device Commander, написание названия и знак
+   Mercury (символ «M») являются обозначениями продукта ТОО
+   «Merlin&Partners». Это уведомление не даёт права их использовать.
+
+5. Сторонние компоненты.
+   В приложение входят компоненты с открытым кодом, например Electron и
+   Chromium. На них действуют их собственные лицензии, которые лежат в
+   пакете приложения (LICENSE.electron.txt, LICENSES.chromium.html). Это
+   уведомление эти лицензии не меняет.
+
+6. Гарантии.
+   Программа предоставляется на условиях Условий использования. Если это
+   уведомление и Условия использования расходятся, действуют Условия
+   использования.
+
+7. Контакты.
+   office@merlin-partners.com
